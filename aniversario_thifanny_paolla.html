@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d38">
+<title>Thifanny Paolla • 15 anos</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--navy:#101d38;--blue:#203c68;--gold:#f4c96b;--cream:#fff6df;--ink:#18233b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px;z-index:-1}
+nav{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 7%;z-index:5}
+.brand{font-family:'Cormorant Garamond',serif;font-size:23px;color:var(--gold);letter-spacing:2px}
+nav a{color:#fff2d3;text-decoration:none;margin-left:24px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:120px 8% 70px;gap:4%;position:relative;background:radial-gradient(ellipse at 78% 43%,#34527a 0%,#1a2d50 35%,#101d38 73%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,29,56,.95),rgba(16,29,56,.25));pointer-events:none}
+.hero-copy,.hero-art{position:relative;z-index:1}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:11px;font-weight:700}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(64px,9vw,122px);line-height:.82;font-weight:500;margin:24px 0;color:#fff5dc}
+h1 span{display:block;color:var(--gold);font-style:italic;margin-left:8%}
+.hero-copy p{max-width:460px;color:#d7deea;line-height:1.8;font-size:15px;margin:30px 0}
+.cta{border:1px solid var(--gold);background:var(--gold);color:#172441;padding:14px 24px;border-radius:2px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:.25s}
+.cta:hover{background:transparent;color:var(--gold);transform:translateY(-3px)}
+.hero-art{justify-self:center;width:min(100%,480px);transform:rotate(2deg);filter:drop-shadow(0 25px 45px #0008)}
+.frame{padding:13px;background:#d5b36c;border:1px solid #f9e1a1;box-shadow:0 0 0 7px #283c5d,0 0 0 9px #d5b36c}
+.frame img{display:block;width:100%;aspect-ratio:1/1.1;object-fit:cover}
+.paint-note{font-family:'Cormorant Garamond',serif;font-size:16px;color:#f7d994;text-align:center;margin-top:18px;font-style:italic}
+.scroll{position:absolute;bottom:25px;left:8%;font-size:10px;letter-spacing:3px;color:#aab8ce}
+section{padding:100px 8%}.section-kicker{text-align:center;color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase}
+.section-title{text-align:center;font:500 clamp(42px,6vw,66px) 'Cormorant Garamond',serif;margin:12px 0 18px}
+.intro{text-align:center;max-width:620px;margin:0 auto 48px;color:#cbd4e2;line-height:1.8;font-size:14px}
+.gallery{background:#f5e8c9;color:var(--ink)}
+.gallery .section-kicker{color:#9b6e28}.gallery .intro{color:#536078}
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:auto}
+.art-card{background:#fffaf0;padding:12px 12px 18px;box-shadow:0 12px 30px #17244120;cursor:pointer;transition:.3s}
+.art-card:hover{transform:translateY(-8px) rotate(-1deg)}
+.art-card img{width:100%;height:270px;object-fit:cover;display:block}
+.art-card h3{font:600 25px 'Cormorant Garamond',serif;margin:14px 5px 3px}
+.art-card p{font-size:11px;color:#697187;margin:0 5px}
+.message{background:linear-gradient(140deg,#1a3158,#101d38);text-align:center;position:relative;overflow:hidden}
+.message-inner{max-width:760px;margin:auto;border:1px solid #d6b66d66;padding:55px 35px;position:relative}
+.message-inner:before,.message-inner:after{content:"✦";position:absolute;color:var(--gold);font-size:25px}.message-inner:before{top:15px;left:20px}.message-inner:after{bottom:15px;right:20px}
+.message blockquote{font:italic 34px/1.35 'Cormorant Garamond',serif;color:#fff0cf;margin:20px 0}
+.message p{color:#cbd4e2;font-size:14px;line-height:1.8}
+.count{display:flex;justify-content:center;gap:14px;margin:32px 0}
+.count div{border:1px solid #d6b66d88;padding:14px 22px;min-width:90px}
+.count strong{display:block;font:600 38px 'Cormorant Garamond',serif;color:var(--gold)}
+.count span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d9dfeb}
+footer{text-align:center;padding:35px 20px;color:#aab8ce;font-size:11px;letter-spacing:1px}
+footer a{color:var(--gold)}
+.modal{position:fixed;inset:0;background:#07101ddd;display:none;place-items:center;padding:20px;z-index:20}
+.modal.show{display:grid}.modal-box{max-width:520px;width:100%;background:#fff3d5;color:#172441;text-align:center;padding:45px 30px;position:relative;border:8px double #c59b4d}
+.modal-box h2{font:600 46px 'Cormorant Garamond',serif;margin:8px}
+.modal-box p{line-height:1.7}.close{position:absolute;right:12px;top:8px;background:none;border:0;font-size:28px;cursor:pointer;color:#172441}
+.lightbox img{max-width:min(90vw,900px);max-height:78vh;object-fit:contain;border:9px solid #f5e8c9}
+.lightbox .close{color:white;right:5%;top:4%;font-size:36px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+@media(max-width:760px){nav{padding:20px 6%}nav a{margin-left:12px;font-size:9px}.brand{font-size:18px}.hero{grid-template-columns:1fr;padding:130px 7% 80px;text-align:center}.hero-copy p{margin:25px auto}.hero-art{width:min(78%,350px);margin-top:20px}.scroll{display:none}section{padding:75px 6%}.art-grid{grid-template-columns:1fr;max-width:430px}.art-card img{height:290px}.message-inner{padding:45px 20px}.message blockquote{font-size:28px}.count{gap:7px}.count div{min-width:0;padding:12px 13px}.count strong{font-size:31px}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav><div class="brand">THIFANNY PAOLLA ✦ XV</div><div><a href="#galeria">Galeria</a><a href="#mensagem">Homenagem</a></div></nav>
+<header class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow">Uma noite pintada de estrelas</div>
+  <h1>Thifanny <span>Paolla</span></h1>
+  <p>Quinze anos de sonhos, descobertas e momentos que merecem ser celebrados. Hoje, a vida ganha novas cores, como uma obra de arte que está apenas começando. "Aos 15 anos de Thifanny Paolla, cada sonho ganha pinceladas de luz e cor — como um céu estrelado de Van Gogh onde o amarelo vibrante ilumina a noite e transforma o simples em eterno."</p>
+  <button class="cta" onclick="openSurprise()">Abrir minha surpresa ✦</button>
+ </div>
+ <div class="hero-art">
+  <div class="frame"><img src="WhatsApp Image 2026-11-27 at 16.08.44.jpeg" alt="A Noite Estrelada, de Vincent van Gogh"></div>
+  <div class="paint-note">“A Noite Estrelada” • Vincent van Gogh, 1889</div>
+ </div>
+ <div class="scroll">DESLIZE PARA DESCOBRIR ↓</div>
+</header>
+<section class="gallery" id="galeria">
+ <div class="section-kicker">Um pequeno museu para uma grande ocasião</div>
+ <h2 class="section-title">Cores que contam histórias</h2>
+ <p class="intro">Assim como Van Gogh transformava sentimentos em pinceladas, que cada novo capítulo da sua vida seja cheio de cor, beleza e coragem para sonhar.</p>
+ <div class="art-grid">
+  <article class="art-card" onclick="showArt(this)"><img src="https://guiadoestudante.abril.com.br/wp-content/uploads/sites/4/2023/04/os-girassois-van-gogh.jpg?quality=70&strip=info&w=1024" alt="A Noite Estrelada"><h3>Os Girassóis</h3><p>1889 • A beleza dos Girassóis</p></article>
+  <article class="art-card" onclick="showArt(this)"><img src="https://santhatela.com.br/wp-content/uploads/2016/10/van-gogh-noite-estrelada-sobre-rodano-d.jpg" alt="O Quarto em Arles"><h3>Noite Estrelada Sobre o Ródano</h3><p>1888 • A beleza dos pequenos detalhes</p></article>
+  <article class="art-card" onclick="showArt(this)"><img src="https://i2.wp.com/virusdaarte.net/wp-content/uploads/2013/11/Shiva1.png" alt="Quarto em Arles, terceira versão"><h3>Terraço do Café à Noite </h3><p>1888 • Um novo começo a cada manhã</p></article>
+ </div>
+</section>
+<section class="message" id="mensagem">
+ <div class="message-inner">
+  <div class="section-kicker">Para Thifanny Paolla</div>
+  <h2 class="section-title">15 anos de você</h2>
+  <blockquote>“Que nunca faltem estrelas no seu céu, cores nos seus dias e sonhos para guiar seus passos.”</blockquote>
+  <p>Que essa nova fase seja tão especial quanto uma obra-prima: única, cheia de personalidade e feita de momentos inesquecíveis. Feliz aniversário!</p>
+  <div class="count"><div><strong>1</strong><span>sonho</span></div><div><strong>5</strong><span>estrelas</span></div><div><strong>∞</strong><span>possibilidades</span></div></div>
+  <button class="cta" onclick="celebrate()">Celebrar os 15 anos ✨</button>
+ </div>
+</section>
+
+<iframe id="video" width="500" height="300" src="https://www.youtube.com/embed/E-0FUbCQU1s?si=noiPo3KigD_ZIiSO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<style>
+    #video{
+        display: block;
+        margin: 20px auto;
+        max-width: 100%;
+    }
+</style>
+<footer>FEITO COM CARINHO PARA THIFANNY PAOLLA • XV ANOS<br><br>Obras de Vincent van Gogh (1853–1890), em domínio público. Imagens via Wikimedia Commons.
+<p>Copyright 2026 - by Willians Silva<br>
+<a class="link" href="https://www.instagram.com/bkzin.dev?cplk=MWJiaHg0emh3Nm1ycg==" target="_blank"> Instagram,</a> |
+<a class="link" href="https://x.com/BK_dev_" target="_blank">X(Twitter)</a></p></footer>
+<div class="modal" id="surprise" role="dialog" aria-modal="true"><div class="modal-box"><button class="close" onclick="closeModal('surprise')" aria-label="Fechar">×</button><div style="font-size:34px">✦ ✧ ✦</div><h2>Feliz 15 anos!</h2><p>Thifanny Paolla, que sua história seja uma pintura extraordinária, cheia de luz, amor, amizades verdadeiras e sonhos realizados.</p><p><b>Hoje o brilho é todo seu! 💛</b></p><button class="cta" onclick="closeModal('surprise');celebrate()">Soltar estrelas</button></div></div>
+<div class="modal lightbox" id="lightbox" onclick="closeModal('lightbox')"><button class="close" aria-label="Fechar">×</button><img id="lightboxImg" alt="Obra de Van Gogh ampliada"></div>
+<script>
+function openSurprise(){document.getElementById('surprise').classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+function showArt(card){document.getElementById('lightboxImg').src=card.querySelector('img').src;document.getElementById('lightbox').classList.add('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('surprise');closeModal('lightbox')}})
+function celebrate(){
+ const c=document.getElementById('confetti'),ctx=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+ const pieces=Array.from({length:180},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height,r:2+Math.random()*5,v:2+Math.random()*5,a:Math.random()*6.28,s:Math.random()*2-1}));
+ let frame=0;function draw(){ctx.clearRect(0,0,c.width,c.height);pieces.forEach(p=>{p.y+=p.v;p.x+=Math.sin(p.a+=.04)*2+p.s;ctx.fillStyle=['#f4c96b','#fff2d3','#79a9d6','#d98272'][Math.floor(Math.random()*4)];ctx.fillRect(p.x,p.y,p.r,p.r*1.8)});if(++frame<180)requestAnimationFrame(draw);else ctx.clearRect(0,0,c.width,c.height)}draw()
+}
+window.addEventListener('resize',()=>{const c=document.getElementById('confetti');c.width=innerWidth;c.height=innerHeight})
+
+</script>
+</body></html>
